@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Já comprei · Estúdio Traço</title>
+<link rel="stylesheet" href="estilo.css">
+<script src="config.js"></script>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="index.html"><span class="logo" aria-hidden="true"></span>Estúdio Traço</a>
+  <nav><a href="index.html#programas">Programas</a><a href="index.html#precos">Preços</a></nav>
+</header>
+<main class="pagina">
+  <h1>Obrigado pela compra!</h1>
+  <ol class="passos">
+    <li><b>Baixe o instalador</b> do programa que você comprou, abaixo.</li>
+    <li><b>Abra o programa.</b> No Mac, na primeira vez, clique com o botão direito e escolha Abrir. No Windows, se aparecer o aviso azul, clique em Mais informações e Executar assim mesmo.</li>
+    <li><b>Ative:</b> clique em "Não ativada" no canto da tela e digite o e-mail da compra e o código da compra da Hotmart (começa com HP, está no e-mail de confirmação).</li>
+  </ol>
+  <div id="downloads" class="downloads"></div>
+  <p class="sub">Problemas para ativar? Escreva para <a id="contato" href="#"></a> com o código da compra.</p>
+</main>
+<script>
+const E = window.ET, NOMES = { traco2d: 'Traço CAD', modelador: 'Traço Planta 3D', render: 'Traço Render', quantitativo: 'Traço Orça' };
+const ROT = { mac: 'Mac (Apple Silicon)', macIntel: 'Mac (Intel)', win: 'Windows' };
+document.getElementById('downloads').innerHTML = Object.keys(NOMES).map(k => {
+  const b = E.baixar[k] || {};
+  const links = Object.keys(b).map(s => b[s] ? `<a class="btn" href="${b[s]}">${ROT[s]}</a>` : '').join('');
+  return `<div class="linha"><span class="nome">${NOMES[k]}</span><span>${links || '<span class="btn off">Em breve</span>'}</span></div>`;
+}).join('');
+const c = document.getElementById('contato'); c.textContent = E.contato; c.href = 'mailto:' + E.contato;
+</script>
+</body>
+</html>

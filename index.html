@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estúdio Traço · programas para arquitetura e engenharia</title>
+<meta name="description" content="CAD 2D, modelador de casas 3D, render realista e quantitativo de acabamentos. Use online grátis ou instale no Mac e no Windows, sem mensalidade.">
+<link rel="stylesheet" href="estilo.css">
+<script src="config.js"></script>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="#"><span class="logo" aria-hidden="true"></span>Estúdio Traço</a>
+  <nav><a href="#programas">Programas</a><a href="#precos">Preços</a><a href="#duvidas">Dúvidas</a><a href="ativar.html">Já comprei</a></nav>
+</header>
+
+<section class="hero">
+  <div class="hero-txt">
+    <p class="selo">Feito por arquiteto, para arquitetos e engenheiros</p>
+    <h1>Desenhe, modele, renderize e orce a obra com programas seus.</h1>
+    <p class="sub">Quatro programas que conversam entre si. Experimente grátis no navegador e, quando gostar, instale a versão completa no Mac ou no Windows, sem mensalidade.</p>
+    <div class="acoes"><a class="btn" href="#programas">Experimentar grátis</a><a class="btn sec" href="#precos">Ver preços</a></div>
+  </div>
+  <div class="hero-arte" aria-hidden="true">
+    <svg viewBox="0 0 420 300"><g fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M40 250h340M60 250V130l90-60 90 60v120M150 70v-30h30v50" />
+      <path d="M90 250v-70h40v70M180 160h40v40h-40zM240 130l60-40 80 40v120h-140" opacity=".55"/>
+      <path d="M40 270h340" stroke-dasharray="4 6" opacity=".5"/><path d="M40 264v12M380 264v12" opacity=".5"/>
+    </g><text x="210" y="292" text-anchor="middle" font-size="12" fill="currentColor" opacity=".6">12,40</text></svg>
+  </div>
+</section>
+
+<section id="programas" class="programas">
+  <h2>Os programas</h2>
+  <div class="cards">
+    <article class="card" data-id="traco2d">
+      <h3>Traço CAD</h3><p class="tag">CAD 2D</p>
+      <p>Linhas, arcos, cotas, textos, hachuras, offset, aparar e estender, com os atalhos que você já usa no AutoCAD. Abre DXF.</p>
+      <ul><li>Online: desenha e salva à vontade</li><li>Completa: exporta DXF, imagem sem marca d'água, funciona sem internet</li></ul>
+      <a class="btn sec" href="traco2d/">Abrir versão online</a>
+    </article>
+    <article class="card" data-id="modelador">
+      <h3>Traço Planta 3D</h3><p class="tag">Planta 2D + maquete 3D</p>
+      <p>Paredes, portas, janelas, cômodos, telhado automático e mobília. A maquete 3D aparece enquanto você desenha a planta.</p>
+      <ul><li>Online: 1 pavimento</li><li>Completa: vários pavimentos, sem internet</li></ul>
+      <a class="btn sec" href="modelador/">Abrir versão online</a>
+    </article>
+    <article class="card" data-id="render">
+      <h3>Traço Render</h3><p class="tag">Render realista</p>
+      <p>Render por traçado de raios com materiais fotográficos, céu e sol reais, luzes em lúmens e biblioteca de móveis e plantas. Abre SketchUp (KMZ/DAE), FBX, OBJ e glTF.</p>
+      <ul><li>Online: imagem até 1600 px com marca d'água</li><li>Completa: resolução livre, sem marca</li></ul>
+      <a class="btn sec" href="render/">Abrir versão online</a>
+    </article>
+    <article class="card" data-id="quantitativo">
+      <h3>Traço Orça</h3><p class="tag">Pisos, rodapés, forro e tabica</p>
+      <p>Lê a planta (DXF, PDF, imagem ou do modelador), calcula m², perdas e paginação, e gera o PDF para orçamento.</p>
+      <ul><li>Online: até 2 quartos, 1 banheiro, 1 cozinha e mais 2 ambientes</li><li>Completa: sem limite de ambientes</li></ul>
+      <a class="btn sec" href="quantitativo/">Abrir versão online</a>
+    </article>
+  </div>
+</section>
+
+<section id="precos" class="precos">
+  <h2>Versão completa</h2>
+  <p class="sub">Pague uma vez pela Hotmart, baixe o instalador e ative com o e-mail da compra.</p>
+  <div class="tabela" id="tabela"></div>
+</section>
+
+<section id="duvidas" class="duvidas">
+  <h2>Dúvidas</h2>
+  <details><summary>Como recebo o programa depois de comprar?</summary><p>Você recebe da Hotmart um e-mail com o código da compra (começa com HP). Baixe o instalador na página <a href="ativar.html">Já comprei</a>, abra o programa e ative com o seu e-mail e esse código.</p></details>
+  <details><summary>Funciona no Mac e no Windows?</summary><p>Sim. Há instaladores para Mac (Apple Silicon e Intel) e para Windows 10 e 11.</p></details>
+  <details><summary>Em quantos computadores posso usar?</summary><p>Cada compra ativa até 2 computadores. Para trocar de computador, desative no antigo ou fale com a gente.</p></details>
+  <details><summary>O Mac ou o Windows mostram um aviso ao abrir. É normal?</summary><p>Sim. No Mac, clique com o botão direito no programa e escolha Abrir. No Windows, clique em Mais informações e depois em Executar assim mesmo.</p></details>
+  <details><summary>Tem garantia?</summary><p>Sim, 7 dias de garantia pela Hotmart: se não gostar, peça o reembolso pela própria Hotmart.</p></details>
+</section>
+
+<footer class="rodape">
+  <p>Estúdio Traço · <a id="contato" href="#"></a></p>
+</footer>
+
+<script>
+const E = window.ET, NOMES = { traco2d: 'Traço CAD', modelador: 'Traço Planta 3D', render: 'Traço Render', quantitativo: 'Traço Orça', pacote: 'Pacote completo (os 4 programas)' };
+document.getElementById('tabela').innerHTML = Object.keys(NOMES).map(k => {
+  const link = E.checkout[k], preco = E.preco[k];
+  return `<div class="linha${k === 'pacote' ? ' destaque' : ''}"><span class="nome">${NOMES[k]}</span><span class="preco">${preco || ''}</span>` +
+    (link ? `<a class="btn" href="${link}">Comprar</a>` : `<span class="btn off">Em breve</span>`) + '</div>';
+}).join('');
+const c = document.getElementById('contato'); c.textContent = E.contato; c.href = 'mailto:' + E.contato;
+</script>
+</body>
+</html>
